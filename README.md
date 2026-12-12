@@ -1,45 +1,37 @@
 # Hi 👋, I'm WaFF
 
-Aspiring DevOps engineer from Minsk, first-year student at BNTU.
-Learning DevOps in public since November 2025 and looking for an internship.
+I'm a DevOps engineer based in Minsk. I manage Linux servers, automate deployments and write tools in Python and Bash.
 
-- currently: Kubernetes and Linux troubleshooting on [SadServers](https://sadservers.com/)
-- worked with: Docker, GitHub Actions, GitLab CI, Ansible, Prometheus, Grafana, Helm
-- learning log: [devops](https://github.com/IsWaFF/devops), weekly notes and labs
-- projects: [iswaff.com](https://iswaff.com/)
-- contact: [Telegram](https://t.me/swawson)
+### Projects
 
-<h3 align="left">Languages and Tools:</h3>
+- [Server provisioning](https://github.com/IsWaFF/webland/blob/main/setup.yml) and [updates](https://github.com/IsWaFF/webland/blob/main/update.yml) with Ansible. The playbooks install Docker, prepare a GitHub Actions runner and handle reboots after package upgrades.
+- [Website deployment](https://github.com/IsWaFF/landingCI_CD-test). GitHub Actions checks Docker builds on pull requests and deploys changes from main with Docker Compose on a self-hosted runner.
+- [Shorty](https://github.com/IsWaFF/shorty). I set up the [image build](https://github.com/IsWaFF/shorty/blob/main/.github/workflows/CI.yml) and [Helm chart](https://github.com/IsWaFF/shorty/tree/main/chart) for a Flask app with PostgreSQL and Traefik on Kubernetes.
+- [KOMPAS-3D automation](https://github.com/IsWaFF/kompas3d-skill). A Claude Code skill and Python tools for the KOMPAS-3D API. CI tests the script runner on Linux and Windows.
+
+[Portfolio](https://iswaff.com/) · [Technical notes](https://github.com/IsWaFF/devops) · [Telegram](https://t.me/swawson)
+
+<h3 align="left">Tools</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=blender" alt="blender" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=grafana" alt="grafana" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/>
-  <img src="assets/mariadb.svg" alt="mariadb" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/>
-  <img src="assets/mssql.svg" alt="mssql" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=gitlab" alt="gitlab" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=ansible" alt="ansible" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=nginx" alt="nginx" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=prometheus" alt="prometheus" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=grafana" alt="grafana" width="40" height="40"/>
 </p>
- 
+
 ### Stats
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IsWaFF&theme=rose_pine)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=IsWaFF&theme=rose_pine) 
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IsWaFF&theme=rose_pine) 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IsWaFF&theme=rose_pine)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IsWaFF&theme=rose_pine)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IsWaFF&theme=rose_pine)
 
 ![](https://komarev.com/ghpvc/?username=IsWaFF&color=green)
