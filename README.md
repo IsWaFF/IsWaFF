@@ -16,6 +16,7 @@ I'm a DevOps engineer based in Minsk. I manage Linux servers, automate deploymen
   <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="40" height="40"/>
@@ -26,6 +27,7 @@ I'm a DevOps engineer based in Minsk. I manage Linux servers, automate deploymen
   <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=prometheus" alt="prometheus" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=grafana" alt="grafana" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/>
 </p>
 
 ### Stats
